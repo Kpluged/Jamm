@@ -723,12 +723,12 @@ const Footer = () => (
         <div className="footer-contact">
           <h4>Contact</h4>
           <p><Mail size={16} /> info@hoccapital.com</p>
-          <p><Phone size={16} /> +1 (555) 000-0000</p>
-          <p><MapPin size={16} /> New York, NY</p>
+          <p><Phone size={16} /> +2347042092539</p>
+          <p><MapPin size={16} /> Lagos, NG</p>
         </div>
       </div>
       <div className="footer-bottom">
-        <p>&copy; 2024 HOC Capital Club. All rights reserved.</p>
+        <p>&copy; 2026 HOC Capital Club. All rights reserved.</p>
       </div>
     </div>
   </footer>
